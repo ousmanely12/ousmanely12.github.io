@@ -10,6 +10,8 @@ Site one-page : présentation, compétences, projets, parcours et formulaire de 
 - HTML5 / CSS3 (sans framework CSS)
 - Formspree pour l'envoi du formulaire de contact
 
+🌐 **En ligne : [ousmanely12.github.io](https://ousmanely12.github.io)** — publié automatiquement par GitHub Actions à chaque push sur `main`.
+
 ## Lancer le projet
 
 ```bash
