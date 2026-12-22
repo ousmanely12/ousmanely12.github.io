@@ -29,13 +29,10 @@ export const About = ({ stats, languages }) => {
           <div className="bio-block glass-card">
             <h3>Mon Profil & Vision</h3>
             <p>
-              Actuellement étudiant en <strong>Licence 3 d'Informatique de Gestion à SMI (Thiès)</strong>,
-              je développe des solutions web et logicielles complètes. Mon objectif est d'apporter 
-              une réelle valeur ajoutée à travers des applications robustes, ergonomiques et pérennes.
+              Au CNRA de Bambey, ma mission de stage portait sur la conception d’un site web pour un restaurant. À SMI, j’ai ensuite travaillé sur BATIPME-SN, un projet collectif de gestion de chantiers.
             </p>
             <p>
-              Engagé activement dans la vie universitaire et associative en tant que <strong>Président du Club Numérique</strong>, 
-              j'aime partager le savoir, organiser des ateliers tech et concevoir des projets innovants.
+              Comme président du Club numérique de SMI, j’ai coordonné des initiatives étudiantes et animé des ateliers sur les outils numériques.
             </p>
 
             <div className="qualities-pills">
@@ -49,7 +46,7 @@ export const About = ({ stats, languages }) => {
           <div className="languages-block glass-card">
             <h3>Langues & Communication</h3>
             <p className="languages-intro">
-              Études d'anglais renforcées en parallèle à l'UCAD pour une collaboration internationale fluide.
+              Deux années d’études d’anglais à l’Université Cheikh Anta Diop de Dakar.
             </p>
 
             <div className="lang-list">

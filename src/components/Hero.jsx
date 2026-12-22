@@ -3,12 +3,9 @@ import { Icons } from './Icons';
 
 // Effet de machine à écrire (Typewriter) pour faire défiler les rôles
 const titles = [
-  "Développeur Web Fullstack",
-  "Développeur React.js & Node.js",
-  "Développeur Mobile React Native",
-  "Étudiant en L3 SMI (Informatique)",
-  "Président du Club Numérique",
-  "Passionné d'Intelligence Artificielle"
+  "Développeur full-stack junior",
+  "React, Node.js et Express",
+  "API REST et bases SQL"
 ];
 
 export const Hero = ({ personal }) => {
@@ -71,7 +68,7 @@ export const Hero = ({ personal }) => {
           <span>•</span>
           <span>DESIGN RESPONSIVE</span>
           <span>•</span>
-          <span>L3 INFORMATIQUE DE GESTION SMI</span>
+          <span>GIT & GITHUB</span>
           <span>•</span>
           <span>⚡ REACT.JS</span>
           <span>•</span>
@@ -87,7 +84,7 @@ export const Hero = ({ personal }) => {
           <span>•</span>
           <span>DESIGN RESPONSIVE</span>
           <span>•</span>
-          <span>L3 INFORMATIQUE DE GESTION SMI</span>
+          <span>GIT & GITHUB</span>
         </div>
       </div>
 
@@ -97,7 +94,7 @@ export const Hero = ({ personal }) => {
         <div className="hero-content">
           <div className="hero-badge">
             <span className="pulsing-dot"></span>
-            <span>Disponible pour Stage & Missions Web</span>
+            <span>{personal.subtitle}</span>
           </div>
 
           <h1 className="hero-title">
@@ -182,13 +179,13 @@ export const Hero = ({ personal }) => {
 
                 <div className="avatar-badge">
                   <Icons.Sparkles size={16} />
-                  <span>L3 SMI</span>
+                  <span>Junior</span>
                 </div>
               </div>
 
               <div className="card-info">
                 <h3>{personal.name}</h3>
-                <p className="card-tagline">Développeur Web & Mobile</p>
+                <p className="card-tagline">{personal.title}</p>
                 
                 <div className="tech-stack-pills">
                   <span>HTML / CSS</span>

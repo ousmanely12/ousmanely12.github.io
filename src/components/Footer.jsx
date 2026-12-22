@@ -13,7 +13,7 @@ export const Footer = ({ personal }) => {
             <span className="logo-symbol">&lt;/&gt;</span>
             <span className="brand-name">{personal.name}</span>
             <p className="brand-tagline">
-              Développeur Web Fullstack passionné, basé à Thiès, Sénégal.
+              Développeur full-stack junior, basé à Thiès, Sénégal.
             </p>
           </div>
 

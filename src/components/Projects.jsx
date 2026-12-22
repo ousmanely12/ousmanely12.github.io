@@ -16,7 +16,7 @@ export const Projects = ({ projects }) => {
           <span className="section-tag">Réalisations</span>
           <h2 className="section-title">Projets <span className="gradient-text">Sélectionnés</span></h2>
           <p className="section-subtitle">
-            Découvrez mes applications concrètes, développées avec passion et rigueur technique.
+            Gestion de chantiers, évaluation pédagogique, chatbot et gestion des congés.
           </p>
         </div>
 

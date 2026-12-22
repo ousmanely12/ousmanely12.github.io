@@ -10,7 +10,7 @@ export const Experience = ({ education, experiences }) => {
           <span className="section-tag">Parcours & Expériences</span>
           <h2 className="section-title">Formation & <span className="gradient-text">Engagements</span></h2>
           <p className="section-subtitle">
-            Une trajectoire universitaire solide couplée à des responsabilités associatives et projets concrets.
+            Mon stage au CNRA de Bambey, ma formation et mes engagements à SMI.
           </p>
         </div>
 
@@ -22,7 +22,7 @@ export const Experience = ({ education, experiences }) => {
               <div className="col-icon">
                 <Icons.GraduationCap size={22} />
               </div>
-              <h3>Diplômes & Études</h3>
+              <h3>Formation</h3>
             </div>
 
             <div className="timeline">
@@ -67,9 +67,9 @@ export const Experience = ({ education, experiences }) => {
                 <div className="timeline-card glass-card highlight-card">
                   <span className="timeline-period">En continu</span>
                   <h4 className="timeline-title">Veille Technologique & Création</h4>
-                  <span className="timeline-institution">Autodidacte & Passionné</span>
+                  <span className="timeline-institution">Apprentissage personnel</span>
                   <p className="timeline-desc">
-                    Exploration continue des frameworks JavaScript, de l'écosystème Node.js, et des intégrations d'APIs d'intelligence artificielle (Groq, OpenAI).
+                    Approfondissement de NestJS et intégration de l’API Groq dans des applications JavaScript.
                   </p>
                 </div>
               </div>

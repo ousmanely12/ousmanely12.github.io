@@ -57,7 +57,7 @@ export const Contact = ({ personal }) => {
           <span className="section-tag">Prendre Contact</span>
           <h2 className="section-title">Discutons de vos <span className="gradient-text">Projets</span></h2>
           <p className="section-subtitle">
-            Besoin d'un développeur motivé, d'un stagiaire polyvalent ou d'une collaboration ? Réponse en moins de 24h.
+            Vous recrutez un développeur full-stack junior au Gabon ou ailleurs ? Échangeons sur votre équipe et vos projets.
           </p>
         </div>
 
@@ -164,7 +164,7 @@ export const Contact = ({ personal }) => {
                   type="text" 
                   id="subject" 
                   name="subject" 
-                  placeholder="Opportunité de stage, projet web..."
+                  placeholder="Poste de développeur junior, projet web..."
                   value={formData.subject}
                   onChange={handleChange}
                 />
