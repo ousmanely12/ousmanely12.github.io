@@ -114,7 +114,7 @@ export const portfolioData = {
       period: "2025 - 2026",
       title: "L3 Informatique de Gestion",
       institution: "Sup Management Intelligentsia (SMI) — Thiès",
-      description: "Soutenance de BATIPME-SN le 16 décembre 2026."
+      description: "Soutenance de fin d’études de licence"
     },
     {
       period: "2024 - 2025",
