@@ -19,7 +19,7 @@ export const portfolioData = {
   stats: [
     { label: "Stage au CNRA", value: "3 mois" },
     { label: "Projets majeurs", value: "4" },
-    { label: "Soutenance de L3", value: "16/20" },
+    { label: "Projet de fin de cycle", value: "BATIPME-SN" },
     { label: "Club Numérique", value: "Président" }
   ],
   skills: [
@@ -114,7 +114,7 @@ export const portfolioData = {
       period: "2025 - 2026",
       title: "L3 Informatique de Gestion",
       institution: "Sup Management Intelligentsia (SMI) — Thiès",
-      description: "Soutenance de BATIPME-SN le 16 décembre 2026. Note de soutenance de 16/20. Validation officielle du diplôme en attente."
+      description: "Soutenance de BATIPME-SN le 16 décembre 2026. Validation officielle du diplôme en attente."
     },
     {
       period: "2024 - 2025",
