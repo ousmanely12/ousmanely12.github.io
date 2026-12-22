@@ -2,13 +2,13 @@ export const portfolioData = {
   personal: {
     name: "Mohamed Ousmane LY",
     title: "Développeur full-stack junior",
-    subtitle: "Ouvert aux postes au Gabon",
+    subtitle: "Développement web et mobile",
     location: "Thiès Keur Dago, Sénégal",
     email: "mohamedousmanely@gmail.com",
     phone: "+221 77 566 72 64",
     // Liens à compléter (laisser vide masque le bouton sur le site)
     github: "https://github.com/ousmanely12",
-    bio: "Je développe des applications web avec React, Node.js, Express et SQL. Avec mon équipe, j’ai conçu BATIPME-SN pour aider les responsables de chantier à suivre les travaux et les dépenses. Basé à Thiès, je recherche un poste de développeur full-stack junior, notamment au Gabon.",
+    bio: "Je développe des applications web avec React, Node.js, Express et SQL. Avec mon équipe, j’ai conçu BATIPME-SN pour aider les responsables de chantier à suivre les travaux et les dépenses.",
     // Déposer le CV dans public/ puis indiquer "/cv-mohamed-ousmane-ly.pdf" ici
     cvUrl: "/cv-mohamed-ousmane-ly.pdf",
     photos: [
