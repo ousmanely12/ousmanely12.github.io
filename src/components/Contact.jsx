@@ -57,7 +57,7 @@ export const Contact = ({ personal }) => {
           <span className="section-tag">Prendre Contact</span>
           <h2 className="section-title">Discutons de vos <span className="gradient-text">Projets</span></h2>
           <p className="section-subtitle">
-            Vous recrutez un développeur full-stack junior au Gabon ou ailleurs ? Échangeons sur votre équipe et vos projets.
+            Vous recrutez un développeur full-stack junior ? Échangeons sur votre équipe et vos projets.
           </p>
         </div>
 
