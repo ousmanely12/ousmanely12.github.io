@@ -1,0 +1,134 @@
+html:root {
+  --bg-primary:#fff; --bg-secondary:#f5f6fa; --bg-card:#fff; --bg-card-hover:#fff;
+  --border-color:#e4e6ec; --border-color-hover:#bac8f5;
+  --text-primary:#090a10; --text-secondary:#515563; --text-muted:#596174;
+  --accent-cyan:#083dfa; --accent-purple:var(--accent-cyan); --accent-gradient:linear-gradient(#063dfa,#063dfa);
+  --badge-bg:#edf2ff; --badge-text:#0a3dd8; --nav-bg:#ffffffed;
+  --shadow-card:none; --shadow-glow:none; --accent-glow:transparent;
+  --font-heading:Inter,system-ui,sans-serif; --font-body:Inter,system-ui,sans-serif;
+  scroll-padding-top:80px; scroll-behavior:smooth;
+}
+html:root[data-theme=dark] {
+  color-scheme:dark; --bg-primary:#0a0b10; --bg-secondary:#12141c; --bg-card:#191c24; --bg-card-hover:#20232e;
+  --border-color:#313541; --text-primary:#fafbff; --text-secondary:#c3c8d4; --text-muted:#adb5c6;
+  --badge-bg:#222e52; --badge-text:#b1cbff; --accent-cyan:#8fb5ff; --nav-bg:#0a0b10eb;
+}
+.portfolio-app {background:var(--bg-primary);color:var(--text-primary)}
+.portfolio-app button {color:inherit}
+.portfolio-app .container {width:92%;padding-inline:0;max-width:1180px}
+.mast {position:sticky;top:0;z-index:99;background:var(--nav-bg);backdrop-filter:blur(18px);border-bottom:1px solid var(--border-color)}
+.mast-inner,.mast nav,.signature,.actions,.filters,.work-head,.tags {display:flex;align-items:center}
+.mast-inner {height:76px;gap:24px}
+.signature {margin-right:auto;font-weight:800;letter-spacing:-.055em;font-size:23px;gap:12px}
+.signature img {width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:55% center}
+.mast nav {gap:clamp(16px,2.5vw,38px);font-size:15px;font-weight:550}
+.mast button,.play {width:42px;height:42px;display:grid;place-items:center;font-size:22px}
+.mast .drawer-button {display:none}
+.mast a:hover,.mast button:hover,.actions a:hover {color:var(--accent-cyan);text-decoration:underline;text-underline-offset:5px}
+.opening {background:linear-gradient(180deg,var(--bg-secondary),var(--bg-primary))}
+.intro {display:grid;grid-template-columns:47% 53%;align-items:center;padding-block:clamp(20px,3vw,46px)}
+.role {font-weight:700;color:var(--accent-cyan);letter-spacing:-.045em;font-size:clamp(17px,2vw,26px)}
+.intro h1 {font:800 clamp(40px,6.55vw,84px)/.99 var(--font-heading);letter-spacing:-.077em;margin:18px 0 22px}
+.intro h1 span,.actions a,.work small {color:var(--accent-cyan)}
+.stack {color:var(--text-secondary);font-size:clamp(16px,1.9vw,24px);font-weight:500}
+.actions {flex-wrap:wrap;gap:18px 28px;font-weight:600;margin-top:25px}
+.intro .actions {font-size:clamp(16px,1.6vw,20px);margin-top:34px}
+.actions .blue,.actions .blue:hover,.portfolio-app .btn-primary {color:white;background:#063dfa;border-radius:60px;padding:13px 28px;box-shadow:none}
+.laptop {position:relative;isolation:isolate}
+.laptop video {width:100%;height:auto;display:block;mask-image:radial-gradient(ellipse 70% 69%,black 70%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 70% 69%,black 70%,transparent 100%)}
+[data-theme=dark] .laptop video {border-radius:28px;mask:none;-webkit-mask:none}
+.laptop .play {position:absolute;bottom:2%;right:1%;color:#202734;background:#e7eaf2;border-radius:50%;font:600 18px system-ui}
+.work {padding-block:18px 88px}
+.work-head {justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.work h2,.portrait h2,.portfolio-app .section-title {font-size:clamp(28px,3.45vw,46px);letter-spacing:-.061em;font-weight:800}
+.filters {gap:3px;border-radius:40px;background:var(--bg-secondary);padding:4px}
+.filters button {padding:9px 18px;border-radius:24px;font-size:14px;font-weight:600}
+.filters [aria-pressed=true] {color:white;background:#063dfa}
+.works {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.works article {display:flex;flex-direction:column;overflow:hidden;border-radius:26px;background:var(--bg-secondary)}
+.works .lead,.works article:only-child {grid-column:1/-1}
+.cover {min-height:clamp(290px,29vw,405px);display:flex;justify-content:center;align-items:flex-start;flex-direction:column;color:white;padding:5%;background:linear-gradient(90deg,#0307149c,transparent 80%),url('/chantier-ly.webp') center 58% / cover}
+.cover:before {content:'';width:58px;height:6px;background:#164aff;border-radius:6px;margin-bottom:18px}
+.cover h3 {font-size:clamp(36px,4.7vw,64px);letter-spacing:-.06em}
+.cover p {font-size:clamp(18px,2.1vw,28px)}
+.app-icon {margin:28px 0 0 26px;font-size:32px;background:#e0e9ff;color:#063dfa;border-radius:16px;width:58px;text-align:center;line-height:58px}
+.copy {padding:26px;display:flex;flex-direction:column;flex:1;align-items:flex-start}
+.copy h3 {letter-spacing:-.04em;font-size:23px}
+.copy p {font-size:15px;color:var(--text-secondary);margin-top:14px}
+.copy .metrics {font-weight:600;color:var(--text-primary);font-size:14px;margin-bottom:22px}
+.copy .actions {font-size:14px;gap:16px}
+.copy small {font-weight:650;margin-bottom:10px}
+.tags {margin-top:auto;flex-wrap:wrap;gap:7px}
+.tags span {font-size:12px;padding:4px 10px;border-radius:20px;background:var(--bg-card);border:1px solid var(--border-color)}
+.lead .copy {padding:32px 5%}
+.lead .copy p {max-width:850px;margin-top:0;font-size:16px}
+.lead .copy .metrics {margin-top:10px}
+.profile-area,#experience {background:var(--bg-secondary)}
+.portrait {padding-top:76px;display:grid;grid-template-columns:40% 1fr;gap:6%;align-items:center}
+.portrait button {position:relative}
+.portrait img {width:100%;height:clamp(265px,26vw,360px);object-fit:cover;object-position:55% 33%;border-radius:24px;display:block}
+.portrait button span {position:absolute;bottom:16px;right:16px;background:#000a;color:white;border-radius:30px;padding:10px 18px}
+.portrait h2 {margin:12px 0}
+.portrait h2+p {font-size:18px;color:var(--text-secondary)}
+.portfolio-app .section-header {text-align:left;margin-bottom:30px}
+.portfolio-app .section-subtitle {margin:0;max-width:680px}
+.portfolio-app .section-tag {padding:0;border:none;background:none;color:var(--accent-cyan);font-size:13px}
+.portfolio-app .gradient-text {background:none;-webkit-text-fill-color:currentColor;color:inherit}
+.portfolio-app .glass-card {border-radius:22px;background:var(--bg-card);box-shadow:none;border:1px solid var(--border-color);backdrop-filter:none}
+.portfolio-app .stat-value {color:var(--accent-cyan);font-size:clamp(20px,2.5vw,34px);letter-spacing:-.055em}
+.portfolio-app .stat-card {padding:24px 8px}
+#about .section-header {display:none}
+#about {padding-top:40px;background:none}
+.portfolio-app .timeline-card,.portfolio-app .contact-tile,.portfolio-app .info-card,.portfolio-app .contact-form {box-shadow:none}
+.portfolio-app .tile-val,.portfolio-app .footer-links a {overflow-wrap:anywhere}
+.portfolio-app input,.portfolio-app textarea {font-size:16px}
+.portfolio-app .skill-bar-fill,.portfolio-app .lang-progress-fill {background:var(--accent-cyan)}
+.portfolio-app .timeline-period {color:var(--badge-text)}
+:focus-visible {outline:3px solid var(--accent-cyan);outline-offset:4px}
+@media(max-width:980px){
+  .works {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mast-inner {gap:10px}
+  .signature {font-size:20px}
+  .mast nav {gap:14px;font-size:14px}
+}
+@media(max-width:840px){
+  .mast-inner {height:64px;gap:3px}
+  .mast .drawer-button {display:grid}
+  .mast nav {display:none}
+  .mast nav.expanded {display:flex;position:absolute;inset:100% 0 auto;flex-direction:column;align-items:stretch;padding:16px 6%;gap:0;background:var(--bg-primary);box-shadow:0 22px 36px #0002}
+  .mast nav a {padding:11px 0;font-size:16px}
+  .signature img {width:37px;height:37px}
+  .intro .actions {gap:14px}
+  .actions .blue {padding:12px 20px}
+  .portrait {grid-template-columns:1fr;gap:25px}
+}
+@media(max-width:700px){
+  .portfolio-app .container {width:90%}
+  .intro {display:flex;flex-direction:column-reverse;text-align:center;padding-block:4px 30px}
+  .laptop {width:min(90%,380px)}
+  .laptop .play {width:36px;height:36px;bottom:0}
+  .intro h1 {font-size:clamp(42px,11.9vw,66px);margin:12px 0;line-height:1.02}
+  .intro .actions {flex-direction:column;gap:12px;margin-top:20px}
+  .intro .blue {width:min(100%,270px)}
+  .work {padding-block:12px 55px}
+  .work-head {margin-bottom:16px}
+  .works {grid-template-columns:1fr}
+  .cover {min-height:325px;background-position:72% center;justify-content:flex-start;padding:28px 20px;background-image:linear-gradient(#050a1acd,transparent 65%),url('/chantier-ly.webp')}
+  .cover:before {height:4px;margin-bottom:9px;width:40px}
+  .copy,.lead .copy {padding:22px}
+  .lead .copy p {font-size:15px}
+  .portrait {padding-top:50px}
+  .portrait h2+p {font-size:16px}
+  .portfolio-app .section {padding-block:52px}
+  .portfolio-app .glass-card {min-width:0}
+  .portfolio-app .stat-value {font-size:clamp(18px,5.2vw,24px)}
+  .portfolio-app .stat-label {font-size:12px}
+  .portfolio-app .info-card,.portfolio-app .contact-form {padding:18px}
+  .portfolio-app .contact-tile {padding:10px;gap:8px}
+  .portfolio-app .tile-val {font-size:13px}
+  .portfolio-app .about-details-grid,.portfolio-app .skills-grid,.portfolio-app .experience-layout,.portfolio-app .contact-grid {grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){
+  html:root {scroll-behavior:auto}
+  .portfolio-app * {transition:none!important;animation:none!important}
+}
