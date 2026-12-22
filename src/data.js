@@ -1,25 +1,25 @@
 export const portfolioData = {
   personal: {
     name: "Mohamed Ousmane LY",
-    title: "Développeur Web Fullstack",
-    subtitle: "Étudiant en L3 Informatique de Gestion (SMI) & Passionné par le numérique",
+    title: "Développeur full-stack junior",
+    subtitle: "Ouvert aux postes au Gabon",
     location: "Thiès Keur Dago, Sénégal",
     email: "mohamedousmanely@gmail.com",
     phone: "+221 77 566 72 64",
     // Liens à compléter (laisser vide masque le bouton sur le site)
     github: "https://github.com/ousmanely12",
-    bio: "Passionné par l'informatique, je maîtrise la conception et le développement de sites web et d'applications modernes (Front-End, Back-End et bases de données). Rigoureux, curieux et doté d'un excellent esprit d'équipe, je m'adapte rapidement aux nouveaux défis techniques. En plus du développement, je maîtrise les outils bureautiques et la création de contenus innovants avec l'IA.",
+    bio: "Je développe des applications web avec React, Node.js, Express et SQL. Avec mon équipe, j’ai conçu BATIPME-SN pour aider les responsables de chantier à suivre les travaux et les dépenses. Basé à Thiès, je recherche un poste de développeur full-stack junior, notamment au Gabon.",
     // Déposer le CV dans public/ puis indiquer "/cv-mohamed-ousmane-ly.pdf" ici
-    cvUrl: "",
+    cvUrl: "/cv-mohamed-ousmane-ly.pdf",
     photos: [
       "/profile-1.jpg",
       "/profile-2.jpg"
     ]
   },
   stats: [
-    { label: "Années d'études sup.", value: "3+" },
+    { label: "Stage au CNRA", value: "3 mois" },
     { label: "Projets majeurs", value: "4" },
-    { label: "Technologies clés", value: "10+" },
+    { label: "Soutenance de L3", value: "16/20" },
     { label: "Club Numérique", value: "Président" }
   ],
   skills: [
@@ -55,7 +55,7 @@ export const portfolioData = {
       icon: "cloud",
       items: [
         { name: "Git & GitHub", level: 85 },
-        { name: "Render, Vercel & Netlify", level: 80 },
+        { name: "Render & Netlify", level: 80 },
         { name: "Suite Office / Docs", level: 90 }
       ]
     }
@@ -65,13 +65,13 @@ export const portfolioData = {
       id: "batipme-sn",
       title: "BATIPME-SN — Gestion de Chantiers BTP",
       category: "web",
-      status: "Mémoire de fin de cycle",
-      description: "Application web de gestion de projets pour le secteur du BTP au Sénégal (cas de SBS) : suivi des chantiers, centralisation des documents, budget et facturation, avec un assistant IA. Projet réalisé en groupe.",
+      status: "Projet de fin de cycle",
+      description: "J’ai participé à la conception et au développement de cette application en équipe. Les responsables peuvent planifier les tâches, comparer les dépenses au budget prévu et suivre les matériaux, la main-d’œuvre et les équipements par chantier.",
       technologies: ["React", "NestJS", "PostgreSQL", "API Groq (IA)", "PWA"],
       githubUrl: "https://github.com/mansanael/smi-2026/tree/btp",
       demoUrl: "https://smi-2026.vercel.app",
       featured: true,
-      metrics: "Devis estimés et rapports par IA, saisie vocale (Whisper), auth JWT"
+      metrics: "Estimation de devis et génération de rapports avec l’IA, saisie vocale et accès par rôle"
     },
     {
       id: "eval-profs",
@@ -80,7 +80,7 @@ export const portfolioData = {
       description: "Plateforme permettant aux étudiants d'évaluer anonymement leurs enseignants, avec un espace dédié pour les étudiants, les professeurs (statistiques, export) et l'administration (comptes, semestres, codes d'inscription).",
       technologies: ["HTML5", "CSS3", "JavaScript", "Node.js", "Express.js", "PostgreSQL", "JWT"],
       githubUrl: "https://github.com/ousmanely12/Plateforme-d-valuation-P-dagogique-des-enseignants-de-SMI",
-      demoUrl: "https://sup-management-intelligentsia-dlw2.onrender.com",
+      // Démo à revérifier : https://sup-management-intelligentsia-dlw2.onrender.com
       demoNote: "Hébergement gratuit : le premier chargement peut prendre ~1 min.",
       featured: true,
       metrics: "API REST, authentification JWT, 3 espaces (étudiant, professeur, admin)"
@@ -89,8 +89,8 @@ export const portfolioData = {
       id: "chatbot-smi",
       title: "Chatbot Intelligent pour Étudiants SMI",
       category: "ai",
-      status: "Projet en cours",
-      description: "Chatbot qui présente les étudiants de l'école avec 4 personnalités au choix (naturel, roast, sympathique, philosophique). Les réponses sont générées par l'IA à partir d'une base de données JSON (RAG).",
+      status: "Projet terminé",
+      description: "Le chatbot utilise des profils au format JSON pour présenter les étudiants de SMI. L’utilisateur choisit parmi quatre tons de réponse. Une fonction Netlify interroge l’API Groq côté serveur.",
       technologies: ["HTML5", "CSS3", "JavaScript", "API Groq (Qwen3)", "Netlify Functions"],
       githubUrl: "https://github.com/ousmanely12/Chatbot-Intelligent",
       demoUrl: "https://chatbot-smi.netlify.app",
@@ -112,9 +112,9 @@ export const portfolioData = {
   education: [
     {
       period: "2025 - 2026",
-      title: "L3 Informatique de Gestion (en cours)",
-      institution: "SMI - Thiès",
-      description: "Approfondissement en génie logiciel, architectures web, bases de données avancées et gestion de projet."
+      title: "L3 Informatique de Gestion",
+      institution: "Sup Management Intelligentsia (SMI) — Thiès",
+      description: "Soutenance de BATIPME-SN le 16 décembre 2026. Note de soutenance de 16/20. Validation officielle du diplôme en attente."
     },
     {
       period: "2024 - 2025",
@@ -130,12 +130,18 @@ export const portfolioData = {
     },
     {
       period: "2022 - 2023",
-      title: "Baccalauréat & L1",
+      title: "Baccalauréat, série L1",
       institution: "Lycée de Bambey",
-      description: "Obtention du baccalauréat scientifique et initiation aux sciences fondamentales."
+      description: "Série littéraire."
     }
   ],
   experiences: [
+    {
+      period: "Septembre à décembre 2025 · 3 mois",
+      role: "Stagiaire en informatique",
+      organization: "Centre national de recherche agronomique (CNRA) de Bambey",
+      description: "Ma mission consistait à concevoir un site web pour un restaurant. J’ai également été initié au câblage réseau."
+    },
     {
       period: "2025 - 2026",
       role: "Président du Club Numérique",
@@ -144,13 +150,13 @@ export const portfolioData = {
     },
     {
       period: "2025 - 2026",
-      role: "Créateur de Contenu & Référent Digital",
+      role: "Créateur de contenus",
       organization: "XAMTECH Challenge",
       description: "Conception des visuels, montage de vidéos et génération de contenus innovants intégrant l'intelligence artificielle pour la compétition."
     }
   ],
   languages: [
-    { name: "Français", level: "80%", desc: "Courant / Langue de travail" },
+    { name: "Français", level: "80%", desc: "Avancé / Langue de travail" },
     { name: "Anglais", level: "50%", desc: "Intermédiaire / Cursus UCAD" }
   ]
 };
