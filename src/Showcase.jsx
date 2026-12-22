@@ -41,11 +41,25 @@ export function Intro({personal}) {
 
 export function Portrait({personal}) {
   const [index,setIndex]=useState(0);
+  const [paused,setPaused]=useState(false);
+  const count=personal.photos.length;
+  useEffect(()=>{
+    if(paused || count<2) return;
+    const timer=window.setInterval(()=>setIndex(i=>(i+1)%count),3000);
+    return ()=>window.clearInterval(timer);
+  },[paused,count]);
   return <div className="container portrait">
-    <button onClick={()=>setIndex((index+1)%personal.photos.length)} aria-label="Photo suivante">
-      <img loading="lazy" src={personal.photos[index]} alt={personal.name}/>
-      <span>{index+1} / {personal.photos.length}　→</span>
-    </button>
+    <div style={{position:'relative'}}>
+      <button style={{display:'block',width:'100%'}} onClick={()=>setIndex(i=>(i+1)%count)} aria-label="Photo suivante">
+        {personal.photos.map((src,i)=><img key={src} src={src} alt={personal.name} aria-hidden={i!==index}
+          style={{position:i===0?'relative':'absolute',inset:0,opacity:i===index?1:0,transition:'opacity .45s ease'}}/>)}
+        <span>{index+1} / {count}　→</span>
+      </button>
+      <button style={{position:'absolute',bottom:16,left:16,background:'#000a',color:'white',borderRadius:30,padding:'10px 16px'}}
+        onClick={()=>setPaused(p=>!p)} aria-label={paused?'Reprendre le défilement':'Suspendre le défilement'}>
+        {paused?'▶':'Ⅱ'}
+      </button>
+    </div>
     <div><p className="role">{personal.subtitle}</p>
       <h2>À propos de moi</h2><p>{personal.bio}</p>
       <div className="actions"><a href={personal.github}>GitHub ↗</a><a href="#contact">Me contacter →</a></div>
