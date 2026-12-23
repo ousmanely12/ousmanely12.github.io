@@ -30,8 +30,8 @@ export function Intro({personal}) {
         </div>
       </div>
       <div className="laptop">
-        <video muted playsInline preload="metadata" width="1000" height="780" ref={player}
-          poster="/intro-ly.jpg" src="/intro-ly.mp4" aria-label="Un ordinateur s’ouvre et affiche du code React"
+        <video muted playsInline preload="metadata" width="1080" height="1080" style={{maskImage:"none",WebkitMaskImage:"none",borderRadius:24}} ref={player}
+          poster="/macbook-projets.jpg" src="/macbook-projets.mp4" aria-label="Le MacBook affiche du code React puis BATIPME-SN, SMI PULSE, Chatbot SMI et Dashboard RH"
           onPlay={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onError={()=>setFailed(true)}/>
         {!failed && <button className="play" onClick={toggle} aria-label={playing?'Mettre en pause':'Lire l’animation'}>{playing?'Ⅱ':'↻'}</button>}
       </div>
